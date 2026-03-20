@@ -1,0 +1,13 @@
+Backend Engineering Lead
+
+Requirements
+- 6+ years of backend development experience
+- Strong Python or Node.js skills
+- Microservices architecture design
+- PostgreSQL and Redis experience
+- Cloud deployment experience on AWS
+- Ability to lead a backend team
+
+Nice to Have
+- Kubernetes expertise
+- Experience with LLM systems

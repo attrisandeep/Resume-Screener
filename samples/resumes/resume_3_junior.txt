@@ -1,0 +1,21 @@
+Nisha Rao
+Email: nisha@example.com
+Location: Seattle, WA
+
+Summary
+Junior software developer with 2 years of experience in frontend development and web APIs.
+
+Experience
+Software Developer, Pixel Labs (2024-Present)
+- Built responsive interfaces using React.
+- Integrated REST APIs and improved UI performance.
+
+Intern, StartHub (2023-2024)
+- Assisted in JavaScript frontend feature development.
+- Wrote automated tests and fixed bugs.
+
+Education
+B.Tech Information Technology, State Engineering College
+
+Skills
+React, JavaScript, HTML, CSS, REST

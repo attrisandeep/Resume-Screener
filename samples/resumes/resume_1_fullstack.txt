@@ -1,0 +1,24 @@
+Sandeep Kumar
+Email: sandeep@example.com
+Location: Buffalo, NY
+
+Summary
+Full-stack engineer with 5+ years of experience building scalable web applications using React, TypeScript, Node.js, and PostgreSQL.
+
+Experience
+Senior Software Engineer, Orion Apps (2022-Present)
+- Designed backend architecture for a multi-tenant SaaS platform.
+- Built REST APIs with Node.js and Express.
+- Developed frontend modules in React and TypeScript.
+- Optimized PostgreSQL queries and introduced Redis caching.
+
+Software Engineer, Nova Cloud (2019-2022)
+- Built internal dashboard tools with React and Redux.
+- Implemented CI/CD pipelines and Docker-based deployments.
+- Collaborated with product and QA teams.
+
+Education
+B.S. Computer Science, SUNY Buffalo (State University of New York)
+
+Skills
+React, TypeScript, JavaScript, Node.js, Express, PostgreSQL, Redis, Docker, REST, System Design

@@ -1,0 +1,118 @@
+
+
+===== PAGE 1 =====
+ 
+Resume Screening with RAG  
+Stack: Node.js + React + RAG/LLM  
+ 
+🎯 Objective 
+A simple AI-powered Resume Screening Tool where recruiters can upload a resume and job description, 
+then get an instant match score with the ability to ask questions about the candidate via chat . 
+Example Workflow: 
+1. Upload a resume (PDF/TXT) ➜ Upload job description (PDF/TXT) 
+2. System analyzes and shows: Match Score (75%) 
+3. Shows: ✅ Strengths, ❌ Gaps, ߅Key insights 
+4. Chat: "Does this candidate have a degree from a state university?" 
+5. Chat: "Do you think they can handle backend architecture?" 
+ 
+Д What You'll Build 
+Backend (Node.js) 
+• Resume parser (PDF → text) 
+• 
+• RAG implementation with embeddings 
+• REST API for upload & chat 
+Frontend (React) 
+• File upload interface 
+• Match score display 
+• Chat interface for Q&A 
+• Resume highlights view 
+ࡏRequired Tech Stack 
+• Node.js 18+ Express.js  
+• React 18 
+• TypeScript (recommended) 
+• 
+• Vector DB (Pinecone/Qdrant/pgvector)  
+• pdf-parse 
+LLM integration (OpenAI/Claude/GEMINI)
+LLM API
+Technical Assessment
+Python + React + RAG/LLM
+Backend (Python)
+
+===== PAGE 2 =====
+ʹ RAG Implementation Requirements 
+ 
+✅ MUST IMPLEMENT:  
+• Document Processing:  Extract text from resume & JD, chunk into sections 
+• Embeddings: Generate vector embeddings for resume chunks 
+• Vector Storage: Store embeddings in vector database (Pinecone, Chroma, or in-memory)  
+• Retrieval: When user asks questions, retrieve relevant resume sections 
+• Augmented Generation: Pass retrieved context + question to LLM for answer 
+ 
+RAG Flow Example: 
+User Question: "Does this candidate have experience with React?" 
+ 
+RAG Process: 
+ʣ Convert question to embedding 
+ʤ Search vector DB for similar resume sections 
+ʥ Retrieve: "Skills: React.js (3 years), Redux, TypeScript..." 
+ʦ LLM generates answer with context: "Yes, the candidate has 3 years of React experience..." 
+ 
+Required Features 
+• Upload Interface: Allow uploading 1 resume + 1 job description (PDF or TXT format) 
+• Resume Analysis: Parse resume, extract: skills, experience, education, summary 
+• Match Scoring: Calculate match percentage based on JD requirements vs resume content 
+• Insights Display: Show: Match score, Key strengths, Missing skills/experience, Overall 
+assessment 
+• Chat Interface (RAG-powered): Ask questions about the resume: 
+• "Does he have a degree from a state university?" 
+• "Can he lead a backend team?" 
+• "What's his experience with PostgreSQL?" 
+• "Is he eligible to work in the US?" 
+• Context-Aware Responses: Chat remembers previous questions and maintains conversation 
+context 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 3 =====
+߳ UI Mockup 
+Resume Screening Tool : 
+• Upload Resume 
+• Upload Job Description: [Choose] [Upload] 
+Match Analysis :  
+• 75% Match 
+• Strengths 
+o 5 years React/Node.js experience  
+o Strong backend architecture skills 
+o BS Computer Science 
+• Gaps 
+  No Kubernetes experience 
+Limited cloud (AWS) exposure 
+ 
+• Ask Questions About This Candidate 
+o You: Does he have a state university degree? 
+o AI: Yes, he graduated from SUNY Buffalo... 
+o Type your question... 
+  
+ 
+ࠏDeliverables 
+1. Source Code Complete backend + frontend in private GitHub repo  
+2. Documentation README.md with setup instructions, API docs, and architecture overview (include diagrams)  
+3. Sample Files 2-3 sample resumes + job descriptions for testing 
+4. Demo Video 3-5 min showing upload → analysis → chat Q&A  
+ 
+⚡ CRITICAL: You must implement actual RAG, not just direct LLM queries! 
+•   Wrong: Sending entire resume + question directly to LLM 
+•    Correct: Embedding → Vector search → Retrieve relevant chunks → Pass to 
+LLM 
+ߴ
+ ] 
+ 
+ 
+ 
+ߕ 

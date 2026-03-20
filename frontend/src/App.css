@@ -1,0 +1,133 @@
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.hero {
+  position: relative;
+
+  .base,
+  .framework,
+  .vite {
+    inset-inline: 0;
+    margin: 0 auto;
+  }
+
+  .base {
+    width: 170px;
+    position: relative;
+    .app-shell {
+      width: min(980px, 92vw);
+      margin: 24px auto;
+      display: grid;
+      gap: 16px;
+    }
+
+    .panel {
+      border: 1px solid #d9d9d9;
+      border-radius: 12px;
+      padding: 16px;
+      background: #fff;
+      text-align: left;
+    }
+
+    .stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    input,
+    button {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #cfcfcf;
+    }
+
+    button {
+      cursor: pointer;
+      width: fit-content;
+      min-width: 120px;
+      background: #111827;
+      color: #fff;
+    }
+
+    .score {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .chat-box {
+      min-height: 130px;
+      max-height: 320px;
+      overflow: auto;
+      border: 1px solid #e4e4e4;
+      border-radius: 8px;
+      padding: 10px;
+      background: #fafafa;
+      margin-bottom: 12px;
+    }
+
+    .chat-form {
+      display: flex;
+      gap: 8px;
+    }
+
+    .chat-form input {
+      flex: 1;
+    }
+
+    .error {
+      color: #b91c1c;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    @media (max-width: 760px) {
+      .columns {
+        grid-template-columns: 1fr;
+      }
+
+      .chat-form {
+        flex-direction: column;
+      }
+    }
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}

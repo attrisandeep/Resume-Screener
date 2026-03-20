@@ -1,0 +1,22 @@
+Arjun Mehta
+Email: arjun@example.com
+Location: Austin, TX
+
+Summary
+Backend-focused engineer with 7 years of experience in Python and distributed systems.
+
+Experience
+Lead Backend Engineer, DataForge (2021-Present)
+- Designed microservices for event-driven systems.
+- Built APIs with Python FastAPI and PostgreSQL.
+- Mentored 4 engineers and led architecture reviews.
+
+Backend Engineer, CloudStack (2017-2021)
+- Built services in Node.js and Express.
+- Worked with AWS, Docker, and Kubernetes for deployments.
+
+Education
+M.S. Computer Science, University of Texas at Austin
+
+Skills
+Python, FastAPI, Node.js, Express, PostgreSQL, AWS, Docker, Kubernetes, Microservices, System Design
